@@ -36,6 +36,16 @@ The browser runs the loop, so every server call is short. The gateway hands back
 
 Next.js 15, React 19, TypeScript, Tailwind, TanStack Query, Three.js. Supabase (Postgres, Auth, Realtime). Cloudflare R2. Gemini for scoring and prompt work. Image models through a swappable gateway. Vitest and Playwright, 900+ unit tests.
 
+## How it was built
+
+One person, several AI agents, one rule: nothing merges until CI is green.
+
+1. I pick the problem and write the spec, including what counts as done.
+2. One task, one branch, one pull request.
+3. AI tools speed up the rest.
+4. CI runs types, lint, unit tests and a build on every pull request.
+5. I review, merge, and a smoke test checks the live site.
+
 ## Run it
 
 ```bash
