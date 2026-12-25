@@ -24,7 +24,7 @@ function emptyBins() {
   return new Array(BINS).fill(0);
 }
 
-// Pure pixel math on the output image (see docs/research/architect-analytics.md §1).
+// Pure pixel math on the output image.
 function computeHistogram(img: HTMLImageElement): Histo | null {
   const { naturalWidth: w, naturalHeight: h } = img;
   if (!w || !h) return null;
@@ -129,8 +129,7 @@ function HistogramChart({ histo, channel, theme }: { histo: Histo; channel: Chan
 
 type Spec = { category: string; details: string };
 
-// Declared / derived render specs — provenance, not a calibrated simulation
-// (see docs/research/architect-analytics.md §3).
+// Declared / derived render specs — provenance, not a calibrated simulation.
 function buildSpecs(
   current: RenderVersion,
   natural: { w: number; h: number } | null,

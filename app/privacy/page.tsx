@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 };
 
 // Processors are described by category, as GDPR Arts. 13–14 allow ("recipients or categories of
-// recipients"). The named list, with locations, goes to business customers under the DPA — see
-// docs/LEGAL.md. Keep the categories below in sync with the services the product actually uses.
+// recipients"). The named list, with locations, goes to business customers under the DPA.
+// Keep the categories below in sync with the services the product actually uses.
 const PROCESSOR_CATEGORIES: [string, string, string][] = [
   ["Cloud hosting and edge network", "Runs the website, the studio and our APIs; routes and protects traffic.", "Everything you send us while using Cerion"],
   ["Database, authentication and realtime", "Stores your account, projects, render history and comments; signs you in; live collaboration.", "Account, studio, collaboration and usage data"],

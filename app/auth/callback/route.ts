@@ -11,7 +11,7 @@ import { friendlyAuthError, safeNextPath } from "@/lib/auth/flow";
 // requires the Supabase Auth "Redirect URLs" allowlist + "Site URL" to match the
 // app origin (localhost AND prod). A mismatch makes Supabase redirect to a
 // different origin where the verifier cookie does not exist, surfacing as
-// "PKCE code verifier not found in storage". See DEPLOY.md §1.
+// "PKCE code verifier not found in storage".
 export async function GET(request: NextRequest) {
   const { searchParams, origin } = new URL(request.url);
   const code = searchParams.get("code");

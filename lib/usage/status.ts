@@ -5,7 +5,6 @@
 // Users see credits, never dollars (0036). A plan grants credits per period — the trial once, Studio
 // every month — and every run has a credit price (lib/engine/models/registry.ts). Dollars stay on
 // the server: the ledger's cost column and the service-wide backstop.
-// See docs/ACCOUNTS_AND_USAGE.md §4.
 import { MODEL_SPECS, creditsFor, isIncludedTool } from "@/lib/engine/models/registry";
 import type { UserTier } from "@/lib/usage/limits";
 

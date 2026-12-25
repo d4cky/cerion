@@ -1,7 +1,7 @@
 ## Phase / scope
 <!-- e.g. Phase 6 — approve + final re-gen -->
 
-## Acceptance (from SPEC.md)
+## Acceptance
 - [ ] Acceptance check for this phase passes locally
 - [ ] `npm test` green
 - [ ] `npx tsc --noEmit` clean

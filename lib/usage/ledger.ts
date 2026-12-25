@@ -6,7 +6,6 @@
 // rows. Legacy path: if those functions aren't deployed yet (a code deploy landing before the
 // migration), fall back to the pre-0030 behaviour — env-var caps, sum-then-insert — so generation
 // keeps working with the old guarantees instead of failing outright.
-// See docs/ACCOUNTS_AND_USAGE.md §4.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { sumLedgerTodayUsd, todayStartIso } from "@/lib/spend";
 import { readUserCapInputs } from "@/lib/usage/enforce";

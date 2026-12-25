@@ -2,7 +2,7 @@
 //   sign-ups open + auto-approve on  → "open"     — accounts go straight into the studio;
 //   sign-ups open + auto-approve off → "waitlist" — accounts are created and wait for approval;
 //   sign-ups closed                  → "closed"   — nobody new can join.
-// The founding offer and the launch plan choices are planned prices (docs/PRICING.md §4); billing
+// The founding offer and the launch plan choices are planned prices; billing
 // doesn't exist yet, so these are what we tell people and ask them, not what we charge.
 
 export type AccessMode = "open" | "waitlist" | "closed";

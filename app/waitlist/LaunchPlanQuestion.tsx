@@ -12,8 +12,8 @@ const chip = (on: boolean) =>
 
 /**
  * The waitlist's one question: which plan would you pick at launch, and who would pay. Each click
- * saves (PUT /api/waitlist/interest) — there's no submit button to forget. The answers are the
- * willingness-to-pay data docs/PRICING.md asks for, shown per user in the Hub.
+ * saves (PUT /api/waitlist/interest) — there's no submit button to forget. The answers
+ * are shown per user in the operator console.
  */
 export function LaunchPlanQuestion({ initialPlan, initialPayer }: { initialPlan: PlanInterest | null; initialPayer: Payer | null }) {
   const [plan, setPlan] = useState<PlanInterest | null>(initialPlan);
