@@ -36,13 +36,22 @@ The browser runs the loop, so every server call is short. The gateway hands back
 
 Next.js 15, React 19, TypeScript, Tailwind, TanStack Query, Three.js. Supabase (Postgres, Auth, Realtime). Cloudflare R2. Gemini for scoring and prompt work. Image models through a swappable gateway. Vitest and Playwright, 900+ unit tests.
 
+## Picking models
+
+A new image model has to earn its place. `npm run eval` runs it against a fixed set of real architectural cases, using the same pipeline as the app.
+
+- Repeats, so a lucky render does not count as a win.
+- Gemini scores adherence, consistency, realism, artifacts and format. The weights change per workflow, and the wrong building is an automatic fail.
+- The judge is checked against human ratings before its verdict counts.
+- The current model stays unless the new one wins by more than the noise.
+
 ## How it was built
 
-One person, several AI agents, one rule: nothing merges until CI is green.
+Solo project. I write the specs and most of the code.
 
-1. I pick the problem and write the spec, including what counts as done.
-2. One task, one branch, one pull request.
-3. AI tools speed up the rest.
+1. I pick the problem and write what counts as done.
+2. I code the core: canvas, editor, engine, API routes, style tools and the eval harness.
+3. AI tools speed up the rest: landing page, limits, site pages and UI polish.
 4. CI runs types, lint, unit tests and a build on every pull request.
 5. I review, merge, and a smoke test checks the live site.
 
