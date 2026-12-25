@@ -36,12 +36,20 @@ The browser runs the loop, so every server call is short. The gateway hands back
 
 Next.js 15, React 19, TypeScript, Tailwind, TanStack Query, Three.js. Supabase (Postgres, Auth, Realtime). Cloudflare R2. Gemini for scoring and prompt work. Image models through a swappable gateway. Vitest and Playwright, 900+ unit tests.
 
+## The AI layer
+
+![AI layer](docs/ai-layer.png)
+
+- **Prompt compiler.** Loose words become a fixed spec: structure, materials, light, landscape, camera. It still works without the LLM, from a small design vocabulary.
+- **Control LoRAs.** Sketches are held by edge control at 0.85, massing models by depth control at 0.70. Masked edits leave every other pixel alone.
+- **House style LoRA.** Renders a person approved become a training set for that studio. After 10, a daily job trains a FLUX LoRA that stacks on the control LoRA. AI scores never pick training data. Built and unit tested, not yet trained on a real studio.
+
 ## Picking models
 
 A new image model has to earn its place. `npm run eval` runs it against a fixed set of real architectural cases, using the same pipeline as the app.
 
 - Repeats, so a lucky render does not count as a win.
-- Gemini scores adherence, consistency, realism, artifacts and format. The weights change per workflow, and the wrong building is an automatic fail.
+- Gemini scores adherence, consistency, realism, artifacts and format. The weights change per workflow. On edits, the wrong building fails even if it looks great.
 - The judge is checked against human ratings before its verdict counts.
 - The current model stays unless the new one wins by more than the noise.
 
