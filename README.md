@@ -53,6 +53,8 @@ A new image model has to earn its place. `npm run eval` runs it against a fixed 
 - The judge is checked against human ratings before its verdict counts.
 - The current model stays unless the new one wins by more than the noise.
 
+What 68 rows of my own test runs say about the judge, including where it fooled me: [my ai judge gives everyone an A](https://www.kaggle.com/code/ducuongminh/my-ai-judge-gives-everyone-an-a).
+
 ## How it was built
 
 Solo project. I write the specs and most of the code.
